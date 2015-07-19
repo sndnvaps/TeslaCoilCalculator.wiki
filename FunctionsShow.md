@@ -1,5 +1,6 @@
-## 展示不同的功能
+## 灞曠ず鍔熻兘
 
+<img src="/pic/1.png" />
 <img src="/pic/1.png"  />
 <img src="/pic/2.png"  />
 <img src="/pic/3.png"  />
